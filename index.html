@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dovydas Skauranskas</title>
+<meta name="description" content="Dovydas Skauranskas — personal site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #1d1a23;
+    --cream: #fff2bb;
+    --red: #ff3716;
+    --rule: #ffffff;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    background: var(--bg);
+    color: var(--cream);
+    font-family: "Archivo", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+    font-size: 20px;
+    line-height: 29px;
+    font-weight: 400;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--red); text-decoration: none; }
+  a:hover, a:focus-visible { text-decoration: underline; }
+
+  /* top bar */
+  .bar {
+    height: 68px;
+    display: flex;
+    align-items: stretch;
+    border-bottom: 1px solid var(--rule);
+  }
+  .bar .mark {
+    display: flex; align-items: center;
+    padding: 0 20px;
+    color: var(--red);
+    font-stretch: 125%;
+    font-weight: 800;
+    font-size: 22px;
+    letter-spacing: 0.02em;
+  }
+  .bar nav { display: flex; align-items: center; gap: 14px; flex: 1; overflow: hidden; }
+  .bar nav a, .bar .cta a {
+    color: var(--cream);
+    font-stretch: 68%;
+    font-weight: 700;
+    font-size: 15px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .bar .cta { display: flex; }
+  .bar .cta a {
+    display: flex; align-items: center;
+    padding: 0 16px;
+    border-left: 1px solid var(--rule);
+    color: var(--red);
+    font-weight: 500;
+  }
+
+  /* name band */
+  .page-header {
+    margin-top: 4px;
+    border-top: 1px solid var(--rule);
+    border-bottom: 1px solid var(--rule);
+    padding: 19px 35px;
+  }
+  h1 {
+    text-align: center;
+    font-stretch: 125%;
+    font-weight: 700;
+    font-size: 46px;
+    line-height: 50px;
+  }
+
+  /* profile block */
+  .profile {
+    margin-top: 2px;
+    border-top: 2px solid var(--cream);
+    border-bottom: 2px solid var(--cream);
+    padding: 25px 20px 22px;
+    text-align: center;
+  }
+  .profile .title {
+    margin-top: 13px;
+    font-size: 35px;
+    line-height: 1.2;
+    font-weight: 600;
+  }
+  .profile .dept {
+    margin: 20px 0 22px;
+    font-weight: 700;
+  }
+  .profile .tick {
+    width: 48px; height: 0;
+    border: 0; border-top: 1px solid var(--cream);
+    margin: 0 auto 26px;
+  }
+  .profile .links a { display: block; font-weight: 700; }
+  .social {
+    display: flex; justify-content: center; gap: 22px;
+    margin-top: 30px;
+  }
+  .social a {
+    width: 28px; height: 28px;
+    background: var(--red);
+    border-radius: 7px;
+    transform: rotate(45deg);
+    display: grid; place-items: center;
+  }
+  .social a:hover { background: var(--cream); }
+  .social svg { width: 15px; height: 15px; transform: rotate(-45deg); fill: var(--bg); }
+
+  /* body copy */
+  main { padding: 48px 25px 64px; max-width: 1200px; }
+  main section + section { margin-top: 29px; }
+  main h2 { font-size: 20px; line-height: 29px; font-weight: 700; }
+  .todo { opacity: 0.55; font-style: italic; }
+
+  footer {
+    border-top: 1px solid var(--rule);
+    padding: 28px 25px 40px;
+    font-size: 15px;
+    line-height: 22px;
+  }
+
+  @media (max-width: 640px) {
+    body { font-size: 18px; line-height: 27px; }
+    .bar nav { display: none; }
+    .bar { justify-content: space-between; }
+    .page-header { padding: 16px; }
+    h1 { font-size: 30px; line-height: 36px; font-stretch: 112%; }
+    .profile .title { font-size: 26px; }
+    main { padding: 36px 16px 48px; }
+    main h2 { font-size: 18px; line-height: 27px; }
+    footer { padding: 24px 16px 32px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <a class="mark" href="#top" aria-label="Home">DS</a>
+  <nav aria-label="Sections">
+    <a href="#experience">Experience</a>
+    <a href="#education">Education</a>
+    <a href="#code">Code</a>
+  </nav>
+  <div class="cta"><a href="#contact">Contact</a></div>
+</header>
+
+<div class="page-header" id="top">
+  <h1>Dovydas Skauranskas</h1>
+</div>
+
+<div class="profile" id="contact">
+  <p class="title">Developer, FANTO AI</p>
+  <p class="dept">Vilnius, Lithuania</p>
+  <hr class="tick">
+  <div class="links">
+    <a href="mailto:skauranskas.dovydas@gmail.com">skauranskas.dovydas@gmail.com</a>
+    <a href="https://github.com/DovydasSkauranskas" target="_blank" rel="noopener">github.com/DovydasSkauranskas</a>
+  </div>
+  <div class="social">
+    <a href="https://github.com/DovydasSkauranskas" target="_blank" rel="noopener" aria-label="GitHub">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5a10.5 10.5 0 0 0-3.32 20.46c.53.1.72-.23.72-.5v-1.8c-2.92.63-3.54-1.4-3.54-1.4-.48-1.22-1.17-1.54-1.17-1.54-.95-.65.08-.64.08-.64 1.05.08 1.6 1.08 1.6 1.08.94 1.6 2.46 1.14 3.06.87.1-.68.37-1.14.66-1.4-2.33-.27-4.78-1.17-4.78-5.18 0-1.15.41-2.08 1.08-2.82-.1-.27-.47-1.33.1-2.78 0 0 .88-.28 2.89 1.08a10 10 0 0 1 5.26 0c2-1.36 2.88-1.08 2.88-1.08.57 1.45.21 2.51.1 2.78.68.74 1.08 1.67 1.08 2.82 0 4.02-2.45 4.9-4.79 5.16.38.33.71.97.71 1.96v2.9c0 .28.19.61.73.5A10.5 10.5 0 0 0 12 1.5Z"/></svg>
+    </a>
+    <a href="mailto:skauranskas.dovydas@gmail.com" aria-label="Email">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20v14H2V5Zm2 2v.4l8 5.2 8-5.2V7H4Zm16 2.8-8 5.2-8-5.2V17h16V9.8Z"/></svg>
+    </a>
+  </div>
+</div>
+
+<main>
+  <section id="experience">
+    <h2>Professional experience includes</h2>
+    <p>Developer, FANTO AI</p>
+  </section>
+  <section id="education">
+    <h2>Education includes</h2>
+    <p>RWTH Aachen University</p>
+  </section>
+  <section id="code">
+    <h2>GitHub</h2>
+    <p><a href="https://github.com/DovydasSkauranskas" target="_blank" rel="noopener">github.com/DovydasSkauranskas</a></p>
+  </section>
+</main>
+
+<footer>
+  <p>Dovydas Skauranskas</p>
+  <p>Vilnius, Lithuania &middot; &copy; 2026</p>
+</footer>
+
+</body>
+</html>
